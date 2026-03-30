@@ -1,0 +1,62 @@
+{
+  "expo": {
+    "name": "SpotGuard",
+    "slug": "handicappedparking-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1E88E5"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.spotguard.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "SpotGuard needs camera access to photograph parking violations.",
+        "NSPhotoLibraryUsageDescription": "SpotGuard needs photo library access to attach existing photos to reports.",
+        "NSLocationWhenInUseUsageDescription": "SpotGuard uses your location to tag violation reports with GPS coordinates."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1E88E5"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.spotguard.app",
+      "permissions": [
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "READ_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "SpotGuard needs camera access to photograph parking violations."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "SpotGuard uses your location to tag violation reports with GPS coordinates."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "SpotGuard needs photo library access to attach existing photos to reports."
+        }
+      ]
+    ]
+  }
+}
